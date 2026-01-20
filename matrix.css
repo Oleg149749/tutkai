@@ -1,0 +1,364 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    background-color: gray;
+
+
+}
+
+.container1 {
+    padding-top: 50px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    position: absolute;
+
+}
+
+
+
+.title {
+    position: absolute;
+    top: 4%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+
+.boxsilc {
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 100px;
+}
+
+
+
+
+
+.twoplustwo {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(93, 88, 88);
+    font-size: 30px;
+    margin-top: 50px;
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+.threeplusthree {
+    font-size: 30px;
+    margin-top: 50px;
+    text-decoration: none;
+    color: black;
+    border: 2px solid transparent;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+.threeplusthree:hover {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(93, 88, 88);
+}
+
+
+
+
+
+
+.twomulttwo {
+    font-size: 30px;
+    margin-top: 50px;
+    text-decoration: none;
+    color: black;
+    border: 2px solid transparent;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+.twomulttwo:hover {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(93, 88, 88);
+}
+
+
+
+
+
+.threemultthree {
+    font-size: 30px;
+    margin-top: 50px;
+    text-decoration: none;
+    color: black;
+    border: 2px solid transparent;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+
+.threemultthree:hover {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(93, 88, 88);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.styl {
+    border: 0.5px solid black;
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgb(155, 151, 151);
+
+}
+
+
+.matrix1 {
+    margin-left: 150px;
+    margin-top: 205px;
+    position: absolute;
+}
+
+
+.camel1 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 90px;
+
+}
+
+.camel2 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 290px;
+}
+
+
+
+
+.plus {
+    font-size: 100px;
+    position: absolute;
+    margin-left: 360px;
+    margin-top: 107px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.camel21 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 430px;
+
+}
+
+
+
+.camel22 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 630px;
+
+}
+
+
+
+.matrix2 {
+    margin-left: 490px;
+    margin-top: 205px;
+    position: absolute;
+}
+
+
+
+.equal {
+    font-size: 100px;
+    position: absolute;
+    margin-left: 700px;
+    margin-top: 107px;
+}
+
+
+
+
+
+
+
+
+
+.camel31 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 790px;
+
+}
+
+
+
+.camel32 {
+    font-size: 160px;
+    line-height: 200px;
+    position: absolute;
+    margin-left: 990px;
+
+}
+
+
+
+.matrix3 {
+    margin-left: 850px;
+    margin-top: 205px;
+    position: absolute;
+}
+
+
+
+.button {
+    position: absolute;
+    margin-top: 235px;
+    margin-left: 1200px;
+    background-color: rgb(175, 170, 170);
+    color: black;
+    border: none;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+
+.button:hover {
+
+    font-size: 21px;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1000;
+    /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.8);
+    /* Black w/ opacity */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 30%;
+    /* Could be more or less, depending on screen size */
+    text-align: center;
+    border-radius: 10px;
+    font-family: 'Inter', sans-serif;
+}
+
+#modalText {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.modal-btn {
+    background-color: #4CAF50;
+    /* Green */
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.modal-btn:hover {
+    background-color: #45a049;
+}
+
+
+.btnphokus {
+    position: absolute;
+    bottom: 200px;
+    left: 20px;
+    z-index: 2000;
+    padding: 10px 20px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 540px;
+}
+
+.btnphokus:hover {
+    background-color: #e60000;
+    color: black;
+}
